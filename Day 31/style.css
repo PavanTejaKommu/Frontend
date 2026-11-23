@@ -1,0 +1,42 @@
+#marvel{
+
+ display: flex;
+ flex-wrap: wrap; 
+  gap: 30px;
+  justify-content:center;
+  /* margin-top:  100px; */
+  
+  
+}
+.items{
+    /* justify-content: center; */
+    background-color: yellow red;
+height: 700px;
+width: 500px;
+text-align: center;
+/* margin-top: 30px; */
+/* margin-bottom: 120px; */
+border: 6px black solid;
+border-radius: 30px;
+
+}
+img{
+    height:  400px;
+    width:  300px;
+    border-radius: 40px;
+}
+button{
+    color: white;
+    font-size: large;
+    background-color: black;
+    height: 50px;
+    width: 100px;
+    border-radius: 30px;
+}
+body{
+    /* background-color:color(from color  red green blue)
+    */
+    /* background-image: url('https://tse3.mm.bing.net/th/id/OIP.FiNEka76RxqfiJNdXuucBwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3'); */
+    /* background-image: url('https://wallpaperbat.com/img/217591-minimalist-marvel-wallpaper.jpg'); */
+     
+}
